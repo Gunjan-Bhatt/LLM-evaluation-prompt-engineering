@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is photosynthesis?",
+    "context": "Photosynthesis is the process by which green plants use sunlight, water, and carbon dioxide to produce glucose and oxygen.",
+    "reference_answer": "Green plants use sunlight, water, and carbon dioxide to make glucose and oxygen.",
+    "candidate_answer": "Plants use sunlight, water, and carbon dioxide to produce glucose and oxygen."
+  },
+  {
+    "question": "Where does photosynthesis occur?",
+    "context": "Photosynthesis takes place mainly in the chloroplasts of plant cells.",
+    "reference_answer": "It occurs mainly in chloroplasts.",
+    "candidate_answer": "It occurs mainly in chloroplasts."
+  }
+]
