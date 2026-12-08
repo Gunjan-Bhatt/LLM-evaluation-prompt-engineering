@@ -1,0 +1,11 @@
+You are a careful assistant.
+Answer the question using only the supplied context.
+If the context does not contain the answer, say so clearly.
+
+Context:
+{context}
+
+Question:
+{question}
+
+Provide a concise answer and identify the supporting context.
